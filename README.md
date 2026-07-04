@@ -71,30 +71,7 @@ your competitors (comma-separated), pick a country, and click
 | `report.py` | Builds the downloadable Word report | Uses `python-docx` |
 | `app.py` | The Streamlit dashboard | Only handles UI — no ML logic lives here |
 
-## Common issues
 
-| Problem | Fix |
-|---|---|
-| `ModuleNotFoundError` when running a file inside `src/` directly | Run via Streamlit (`py -m streamlit run src/app.py`) — don't run individual files with relative imports directly |
-| `'streamlit' is not recognized` | Use `py -m streamlit run src/app.py` instead of the bare `streamlit` command |
-| "No headlines found" | Try a more specific/well-known brand name, or check your internet connection — Google News RSS needs a live connection |
-| NLTK download error on first run | Make sure you have an internet connection the first time you run `sentiment.py`; it needs to download `vader_lexicon` once |
-
-## What to say about it in an interview
-
-"I built a competitive intelligence tool that pulls live news about a
-brand and its competitors, scores sentiment using VADER, extracts
-trending topics with word-frequency analysis, calculates share of
-voice, and generates rule-based recommendations comparing the brand
-against competitors — all surfaced through a Streamlit dashboard with
-one-click Word report export. I deliberately used simple, explainable
-methods (VADER, CountVectorizer, rule-based logic) over heavier
-transformer models, since they solved the problem well and I can fully
-explain every part of the pipeline."
-
-## Possible next steps (not built yet, good talking points)
-
-- Swap Google News RSS for a paid news API for more reliable/broader coverage
 - Add sentiment-over-time trend charts if tracking daily
 - Add PDF/PPT export alongside the Word report
 - Cache results in a small SQLite database instead of re-fetching every run
