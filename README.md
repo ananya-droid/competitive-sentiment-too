@@ -1,4 +1,5 @@
-# 📊 Competitive Sentiment Benchmarking Tool (https://competitive-sentiment-tool-jz54hhfn3vgprt4rrj6k8w.streamlit.app/)
+# 📊 Competitive Sentiment Benchmarking Tool 
+(https://competitive-sentiment-tool-jz54hhfn3vgprt4rrj6k8w.streamlit.app/)
 
 An AI-powered tool that pulls **live news headlines** for a brand and its
 competitors, scores sentiment, extracts trending topics, calculates share
